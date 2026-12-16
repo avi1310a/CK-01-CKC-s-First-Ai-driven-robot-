@@ -1,0 +1,256 @@
+AI DRIVEN MOBILE ROBOT
+COMPLETE COMPONENT BUY LIST
+SARAS 2.0-STYLE BUILD USING RASPBERRY PI 4 4GB
+
+IMPORTANT
+This list is designed to be close to SARAS 2.0. Prices vary by seller and stock.
+The LD06 LiDAR and other advanced parts may push the total above the original
+30,000 rupee budget.
+
+============================================================
+1. MAIN COMPUTER AND STORAGE
+============================================================
+
+[ ] 1 x Raspberry Pi 4 Model B, 4 GB RAM
+    Main computer for AI, camera, display, audio, sensors, and robot software.
+
+[ ] 1 x 64 GB or larger microSD card
+    Class 10 or better. Used for Raspberry Pi OS and project files.
+
+[ ] 1 x Raspberry Pi 4 case with heatsinks and cooling fan
+    The case must allow access to the GPIO, camera, USB, and micro-HDMI ports.
+
+[ ] 1 x Raspberry Pi 4 USB-C power cable
+    Use a suitable 5 V, 3 A supply when testing the Pi separately.
+
+[ ] 1 x micro-HDMI to HDMI cable
+    Connects the Raspberry Pi 4 to the 7-inch display.
+
+============================================================
+2. DISPLAY AND ROBOT FACE
+============================================================
+
+[ ] 1 x 7-inch HDMI display
+    Recommended: 1024 x 600 resolution with HDMI driver board.
+    Touch is optional because the screen will mainly show animated eyes.
+
+[ ] 1 x Display power cable
+    Usually USB-A to micro-USB or USB-C, depending on the display model.
+
+[ ] 1 x Display mounting frame or bracket
+    Holds the display safely in the front of the robot.
+
+============================================================
+3. CAMERAS, MICROPHONE, AND SPEAKER
+============================================================
+
+[ ] 1 x Raspberry Pi Camera Module 3
+    Main camera for computer vision and object observation.
+
+[ ] 1 x Compatible Pi camera ribbon cable
+    Confirm that the cable fits the Raspberry Pi 4 camera connector.
+
+[ ] 1 x Small USB webcam
+    Secondary front-facing camera, mounted near the bumper.
+
+[ ] 1 x USB omnidirectional microphone
+    Voice input for conversations and commands.
+
+[ ] 1 x USB speaker
+    Plays AI responses, alerts, and other sounds.
+
+[ ] 1 x USB hub, preferably powered
+    Recommended if the Pi does not have enough free USB ports for the webcam,
+    microphone, speaker, and ESP32.
+
+============================================================
+4. DRIVE SYSTEM
+============================================================
+
+[ ] 4 x JGA25-370 geared DC motors with encoders
+    Recommended: 12 V, approximately 200 RPM, with Hall encoders.
+    Buy encoder motors, not plain motors.
+
+[ ] 4 x Rubber wheels with hubs
+    Recommended diameter: approximately 65 to 80 mm.
+    The hub must match the motor output shaft.
+
+[ ] 4 x JGA25 motor mounting brackets
+    Brackets must match the selected motor model.
+
+[ ] 1 x Caster wheel
+    Supports the robot body and allows smooth turning.
+
+[ ] 1 x Cytron MDD10A dual-channel motor driver
+    Controls the left and right motor pairs.
+    Verify the motors' combined stall current before purchasing.
+
+[ ] 1 x ESP32 DevKit board
+    Reads encoders and handles low-level motor control.
+
+[ ] 1 x USB data cable for the ESP32
+    Must match the USB connector on the selected ESP32 board.
+
+============================================================
+5. NAVIGATION AND OBSTACLE SENSING
+============================================================
+
+[ ] 1 x LDROBOT LD06 360-degree LiDAR
+    Main room-scanning sensor for mapping and navigation.
+
+[ ] 1 x LD06 power and data cable
+    Confirm the connector and voltage requirements with the selected module.
+
+[ ] 1 x DFRobot 8 x 8 VL53L7CX ToF sensor
+    Front-facing depth sensor for close-range obstacle detection.
+
+[ ] 1 x ToF sensor cable
+    Use the supplied I2C/UART cable if included with the sensor.
+
+[ ] 3 x HC-SR04 ultrasonic sensors
+    Additional obstacle detection around the front and sides.
+    Use a voltage divider or level shifter for the echo signal connected to
+    Raspberry Pi GPIO or use the ESP32 to read the sensors.
+
+[ ] 1 x Bumper or contact switch system
+    Physical collision detection for emergency stopping.
+
+============================================================
+6. BATTERY AND POWER SYSTEM
+============================================================
+
+[ ] 1 x 3S2P rechargeable lithium-ion battery pack
+    11.1 V nominal, with a built-in BMS and suitable continuous current rating.
+
+[ ] 1 x Charger for the selected 3S lithium-ion battery pack
+    Must match the battery chemistry and charging connector.
+
+[ ] 1 x 5.1 V, 5 A DC-DC buck converter
+    Provides stable power to the Raspberry Pi.
+
+[ ] 1 x 5 V, 3 A DC-DC buck converter
+    Provides separate power for the display and 5 V peripherals.
+
+[ ] 1 x Main power switch
+    Turns the complete robot on and off.
+
+[ ] 1 x Latching emergency-stop switch
+    Quickly disconnects motor power during testing.
+
+[ ] 1 x Fuse holder
+    Installed between the battery and the power distribution wiring.
+
+[ ] 2 to 3 x Spare fuses
+    Select the fuse ratings after checking the battery and motor current.
+
+[ ] 1 x Power distribution terminal block or distribution board
+    Distributes battery power to the motor driver and voltage converters.
+
+============================================================
+7. CHASSIS AND MECHANICAL PARTS
+============================================================
+
+[ ] 1 x Three-level robot chassis
+    Can be 3D printed, laser-cut acrylic, plywood, or another strong material.
+    It must fit the four motors, Pi, battery, display, cameras, LiDAR, and
+    sensors.
+
+[ ] 1 x LiDAR mounting bracket
+    Positions the LiDAR above the robot with a clear 360-degree view.
+
+[ ] 1 x Raspberry Pi mounting plate or bracket
+    Keeps the Pi secure and allows airflow.
+
+[ ] 1 x Battery holder or battery mounting strap
+    Prevents the battery from moving inside the robot.
+
+[ ] 1 x Camera mounting bracket
+    Holds the Pi camera and keeps its view clear.
+
+[ ] 1 x ToF sensor mounting bracket
+    Holds the sensor at the front of the robot.
+
+[ ] 1 set of M2.5 screws, nuts, and nylon standoffs
+    For mounting the Raspberry Pi and display-related hardware.
+
+[ ] 1 set of M3 screws, nuts, washers, and standoffs
+    For mounting motors, sensors, brackets, and chassis plates.
+
+[ ] 1 set of rubber vibration pads or spacers
+    Helps reduce vibration reaching the Pi, camera, and LiDAR.
+
+============================================================
+8. WIRING AND CONNECTORS
+============================================================
+
+[ ] 1 roll of 16 or 18 AWG red and black wire
+    For battery, motor driver, and high-current power connections.
+
+[ ] 1 set of thinner hookup wire
+    For sensors, switches, and low-current connections.
+
+[ ] 1 set of male-to-male jumper wires
+
+[ ] 1 set of male-to-female jumper wires
+
+[ ] 1 set of female-to-female jumper wires
+
+[ ] 1 set of screw terminal connectors
+    For motor driver, battery, and power wiring.
+
+[ ] 1 set of JST, Dupont, or suitable plug connectors
+    For removable motor, sensor, battery, and controller connections.
+
+[ ] 1 roll of heat-shrink tubing
+
+[ ] 1 pack of cable ties
+
+[ ] 1 roll of electrical insulation tape
+
+[ ] 1 small pack of cable labels
+    Useful for identifying motor, encoder, battery, and sensor wires.
+
+============================================================
+9. BASIC ASSEMBLY TOOLS
+============================================================
+
+[ ] 1 x Soldering iron and solder
+[ ] 1 x Wire stripper and cutter
+[ ] 1 x Multimeter
+[ ] 1 x Small screwdriver set
+[ ] 1 x Drill or rotary tool, if the chassis needs holes
+[ ] 1 x Heat gun or safe method for shrinking heat-shrink tubing
+
+These tools may be borrowed from the school instead of purchased.
+
+============================================================
+10. REQUIRED NON-HARDWARE ITEMS
+============================================================
+
+[ ] Wi-Fi connection for the Raspberry Pi
+[ ] AI API account and API key
+[ ] Separate safe storage for the API key
+[ ] GitHub repository for code, documentation, and wiring diagrams
+[ ] Computer for programming the Raspberry Pi and ESP32
+[ ] Monitor, keyboard, and mouse for initial Raspberry Pi setup
+
+Never upload the API key to GitHub. Store it in a local environment file that
+is excluded using .gitignore.
+
+============================================================
+MINIMUM BUYING ORDER
+============================================================
+
+Buy and test these first:
+
+1. Raspberry Pi 4, microSD card, case, cooling, and power cable
+2. ESP32, two encoder motors, two wheels, and motor driver
+3. Battery, charger, buck converters, switch, fuse, and wiring
+4. Chassis and caster wheel
+5. 7-inch HDMI display
+6. Microphone and speaker
+7. Pi camera and USB webcam
+8. ToF and ultrasonic sensors
+9. LD06 LiDAR
+
+The robot should be tested after each group of parts is added.
