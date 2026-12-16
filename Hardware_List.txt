@@ -1,0 +1,29 @@
+Qty.	Component to buy	Required specification / purpose
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1	Raspberry Pi 4 Model B, 4 GB	Main computer, as decided
+1	microSD card	64 GB, Class 10 or better, for the operating system and project files
+1	Pi 4 case with heatsinks and fan	Must leave access to the camera and USB ports
+1	micro-HDMI to HDMI cable	Connects the Pi 4 to the screen
+1	7-inch HDMI display	1024×600 or similar, with its HDMI driver board and power cable; touch is not needed just to show eyes
+1	Raspberry Pi Camera Module 3	Main camera; include a ribbon cable compatible with Pi 4
+1	Small USB webcam	Second camera, mounted near the front bumper
+1	USB omnidirectional microphone	Voice input
+1	USB speaker	Spoken replies and sound
+1	ESP32 DevKit board	Reads motor encoders and handles low-level motor control
+1	USB data cable for ESP32	Must match the board’s USB socket
+1	Cytron MDD10A dual-channel motor driver	Drives left and right motor pairs; each channel is rated up to 10 A continuous. Check the motors’ combined stall current per side before ordering. Driver specifications and listing
+4	JGA25-370 geared DC motors with encoders	12 V, around 200 RPM; buy encoder versions, not plain motors. One current listing is ₹799 each. Motor listing
+4	Rubber wheels with hubs	Fit the motors’ output shafts; roughly 65–80 mm wheels are suitable for a small indoor robot
+4	Motor mounting brackets	Must fit the selected JGA25 motors
+1	LDROBOT LD06 360° LiDAR	Main room-scanning sensor for navigation; include its power/data cable
+1	DFRobot 8×8 VL53L7CX ToF sensor	Front/bumper depth and obstacle sensing; buy the sensor board with its cable and mounting bracket. Sensor listing
+1	Three-level chassis set	Custom-cut or 3D-printed plates sized for four motors, Pi, screen, cameras, LiDAR, and battery
+1 set	Mounting hardware	M2.5 standoffs/screws for the Pi and M3 screws, nuts, and standoffs for chassis and sensor mounts
+1	Assembled 3S2P lithium-ion battery pack	11.1 V nominal, with built-in BMS; choose one whose continuous current rating suits the motors
+1	Charger for that battery pack	Must match the pack’s 3S lithium-ion chemistry and charging connector
+1	5.1 V, 5 A DC-DC buck converter	Powers the Raspberry Pi from the battery
+1	5 V, 3 A DC-DC buck converter	Separate supply for the display and 5 V peripherals
+1	Main power switch and fuse holder with fuse	Fuse rating must be selected to suit the pack, wiring, and motor current
+1	Latching emergency-stop switch	Cuts motor power quickly during testing
+1 set	Power and signal wiring	16–18 AWG wire for battery/motor power; jumper wires and suitable connectors for ESP32, encoders, LiDAR, and ToF
+1 set	Cable management and distribution parts	Terminal block or distribution board, heat-shrink tubing, and cable ties
